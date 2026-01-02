@@ -1,0 +1,876 @@
+fileFormatVersion: 2
+guid: 3942de46b1c98f744bdd2a2b2b6fddd6
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1524
+        width: 610
+        height: 748
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3d2f744bba70464f8fed280023ab8b4
+      internalID: 1151180315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_1
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 2263
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5401abb913671d4ab3209d4b7a978c7
+      internalID: -248123095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_2
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 2230
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 445b9ff52125e8045b4a0b46b30feb5b
+      internalID: -1487824284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_3
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 1524
+        width: 610
+        height: 748
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25e318bdb906e5142821185dfdd00d6f
+      internalID: 1394709932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_4
+      rect:
+        serializedVersion: 2
+        x: 917
+        y: 2263
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f00b5a8fa5183ef4eb2d3267707d6f0a
+      internalID: -410485832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_5
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 2230
+        width: 55
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 092ac9bbe9f2d364d8f7c594dd55ca77
+      internalID: 1499220706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_6
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 1524
+        width: 613
+        height: 748
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bd21bd1147d72d4eaf2fe377fa88745
+      internalID: 1462684440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_7
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 2263
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95a7e25e34debed45afb3e12754e8269
+      internalID: -148675336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_8
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 2230
+        width: 67
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47bcc04e9ea80f5478ae459d15dadb10
+      internalID: 1788675719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_9
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 2104
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db4623ff404717541a93ed7a3406caed
+      internalID: -834984901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_10
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 2104
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5a2e4e54d125ed47bdeb1abd839aca0
+      internalID: -2104394581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_11
+      rect:
+        serializedVersion: 2
+        x: 1827
+        y: 2104
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 209bac3748130fd48a03a5b5454926e0
+      internalID: 2127584130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 761
+        width: 606
+        height: 747
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1de854da48a124996bfa869b99ca8a
+      internalID: 120335750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_13
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1499
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06d9214d60d579845badf9ce9cb7abf1
+      internalID: -932412394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_14
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1468
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6e2032b9eda4a04f8a8699023df5c6e
+      internalID: 1051780734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_15
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 761
+        width: 610
+        height: 747
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7fdd99c235aae614fb7307aad39e5f92
+      internalID: 991059110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_16
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1499
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e83c45be3cda8a4f8d83fa3a4f8790c
+      internalID: 1162210457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_17
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1468
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41145a156a5ac3a4cb3ebc748cd603f7
+      internalID: 1229220614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_18
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 761
+        width: 617
+        height: 747
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce1bd9d178df5b4c9baa016edc69c05
+      internalID: -1451833334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_19
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 1499
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7229cbe6fc14984094e78a8890e1dd3
+      internalID: 1238990341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_20
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 1468
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8fff9b63d0c3b640b614589ce7179e1
+      internalID: -779981194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_21
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1341
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e227636b5b987d643ba34416294e1f12
+      internalID: 154351030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_22
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1341
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a19d44b30da58e498bc5ef692bcae65
+      internalID: -263394713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_23
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1341
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af745d2acd9a86645aa88b8fd87c67fc
+      internalID: 1141933466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_24
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 1118
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9190ebbf7fbe6b848a8a8d58580868e7
+      internalID: 1345193279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_25
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 0
+        width: 610
+        height: 744
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b3a16d33f55ba2468e580cb045fbe01
+      internalID: -386637945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_26
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 736
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63bca903e545ae04ca1b303019ad59bb
+      internalID: -1928536371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_27
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 695
+        width: 49
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e732e13c583e9da46b6c6696f7ec2baf
+      internalID: -1990613246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_28
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 0
+        width: 611
+        height: 744
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ec2a5ea40b169a488db5ef7de0a1191
+      internalID: 323192444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_29
+      rect:
+        serializedVersion: 2
+        x: 1533
+        y: 735
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c0029c99fe67644c92a9089a1e2be97
+      internalID: -767188670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_30
+      rect:
+        serializedVersion: 2
+        x: 1582
+        y: 702
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84ec646e3d8d8404e8538fd3d725caa0
+      internalID: 331093888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_31
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 576
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8a1f99126282f84b9e4e00797de357c
+      internalID: -2040003897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Portraits_Hendrick_Charles_32
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 576
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fdcfa19588bfd54cb46dac708448987
+      internalID: 1876018168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f21fca720ad7d7941a52d6f6f9dcbc95
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Portraits_Hendrick_Charles_0: 1151180315
+      Portraits_Hendrick_Charles_1: -248123095
+      Portraits_Hendrick_Charles_10: -2104394581
+      Portraits_Hendrick_Charles_11: 2127584130
+      Portraits_Hendrick_Charles_12: 120335750
+      Portraits_Hendrick_Charles_13: -932412394
+      Portraits_Hendrick_Charles_14: 1051780734
+      Portraits_Hendrick_Charles_15: 991059110
+      Portraits_Hendrick_Charles_16: 1162210457
+      Portraits_Hendrick_Charles_17: 1229220614
+      Portraits_Hendrick_Charles_18: -1451833334
+      Portraits_Hendrick_Charles_19: 1238990341
+      Portraits_Hendrick_Charles_2: -1487824284
+      Portraits_Hendrick_Charles_20: -779981194
+      Portraits_Hendrick_Charles_21: 154351030
+      Portraits_Hendrick_Charles_22: -263394713
+      Portraits_Hendrick_Charles_23: 1141933466
+      Portraits_Hendrick_Charles_24: 1345193279
+      Portraits_Hendrick_Charles_25: -386637945
+      Portraits_Hendrick_Charles_26: -1928536371
+      Portraits_Hendrick_Charles_27: -1990613246
+      Portraits_Hendrick_Charles_28: 323192444
+      Portraits_Hendrick_Charles_29: -767188670
+      Portraits_Hendrick_Charles_3: 1394709932
+      Portraits_Hendrick_Charles_30: 331093888
+      Portraits_Hendrick_Charles_31: -2040003897
+      Portraits_Hendrick_Charles_32: 1876018168
+      Portraits_Hendrick_Charles_4: -410485832
+      Portraits_Hendrick_Charles_5: 1499220706
+      Portraits_Hendrick_Charles_6: 1462684440
+      Portraits_Hendrick_Charles_7: -148675336
+      Portraits_Hendrick_Charles_8: 1788675719
+      Portraits_Hendrick_Charles_9: -834984901
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

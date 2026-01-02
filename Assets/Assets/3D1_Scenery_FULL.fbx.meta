@@ -1,0 +1,347 @@
+fileFormatVersion: 2
+guid: 9752a6b94ca6e024e9e99465d5030b92
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Default_Material
+    second: {fileID: 2100000, guid: 8e548c6f6b17bde4793a4542afb9ed59, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: WaterPlant1
+    second: {fileID: 2100000, guid: 06c5106cb71bf794a82385dcaa430be9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert1
+    second: {fileID: 2100000, guid: ef049af62ed33ca418275992b5d57d87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: lambert5
+    second: {fileID: 2100000, guid: 0686be024b18d63489ab78207d0910f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Algae_BC
+    second: {fileID: 2100000, guid: 7ff0f31be01c78d41a3cd0637afe2b2d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_BlackAshBark_BC
+    second: {fileID: 2100000, guid: c926be94fe0f5d349b2c4450eab5b7ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_BlackAshLeaves_BC
+    second: {fileID: 2100000, guid: fb13b8516d5d9c84aaea2cf92c464256, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Boat_BC
+    second: {fileID: 2100000, guid: 717adbb84dc4b9b4a9936d3c1ba78c34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_ChairandMailbox_BC
+    second: {fileID: 2100000, guid: b29e02e6a2c6e604f857c4deabbb5809, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_ChickenCoop_BC
+    second: {fileID: 2100000, guid: fbe64006673466a49bd75686b19b9342, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Chicken_Wire
+    second: {fileID: 2100000, guid: 3fd82957c63f26740afbea709f4643b6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Concrete_BC
+    second: {fileID: 2100000, guid: 8ea2336b349832c44b2ab1ebbeef4f07, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_CrateBarrel_BC
+    second: {fileID: 2100000, guid: 675ec715d14c26c4c8ea6babd2d6dcc7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Fishes_BC
+    second: {fileID: 2100000, guid: 993519fe54eb4804d84d01d71f18fce0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_GlassBucket_BC
+    second: {fileID: 2100000, guid: 541954c0c3193934dab123fca80c6968, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Grasses_BC
+    second: {fileID: 2100000, guid: 02c090c3afc71c94598c72c1eb7b9b61, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_GrassyShrub_BC
+    second: {fileID: 2100000, guid: 278417d757d59e14e8bf29909f42fd2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_LeavesAndFootsteps_BC
+    second: {fileID: 2100000, guid: 8c8879669d4e0054eb96c7561eb6ba64, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_LilyPad_BC
+    second: {fileID: 2100000, guid: 2905a5aafe35cd941bdebe2752980e31, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_MangroveBarkBottom_BC
+    second: {fileID: 2100000, guid: 33a5d9e083fd84c4d8918896119636bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_MangroveBark_BC
+    second: {fileID: 2100000, guid: 50fb9bd6abe1ad2448608f80b01b2129, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_MangroveLeaves_BC
+    second: {fileID: 2100000, guid: 7b605cfa9702c4c4fafdb77243799d68, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_MossyRock_BC
+    second: {fileID: 2100000, guid: 616fab22ce2d04d4a98df6af798a4f86, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_MuddyGround
+    second: {fileID: 2100000, guid: 8e796b7cfcd056f4a8721a267bd8056f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_MuscadineGrape_BC
+    second: {fileID: 2100000, guid: 23954e84fc24f364482b8336010e4336, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_PlasticSail_BC
+    second: {fileID: 2100000, guid: ca0808122c1548c48ad6887c876fdb1d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_TilableWood
+    second: {fileID: 2100000, guid: fa7af1e00eab6494da1420b567147903, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_TrimTextures_BC
+    second: {fileID: 2100000, guid: b378b0016076d564db42888454e7a935, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_WhiteSedge_BC
+    second: {fileID: 2100000, guid: f853331223532b04ba86b5e65a27cf41, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_WoodUniqueTextures_BC
+    second: {fileID: 2100000, guid: 5d28ef7a3dd35d2468d8c7b366e01e73, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_books_BC
+    second: {fileID: 2100000, guid: fc813be25640126458379a105a52f370, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_chicken_BC
+    second: {fileID: 2100000, guid: 71951b9ad99022243aa73b5b41c3fa63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_fern_BC
+    second: {fileID: 2100000, guid: dcfe2e62a69490b41bb93ac2aa7a6035, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_grassToMud
+    second: {fileID: 2100000, guid: 61ccf521c77340046804ec51183ff603, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_ground
+    second: {fileID: 2100000, guid: 22adda830e3d1c449b367d13c9a3c57f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_moss_BC
+    second: {fileID: 2100000, guid: 36209e7a0d4aada4ebf9e9e937a943d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_pathwayEnd_BC
+    second: {fileID: 2100000, guid: f1cb26d753866f941954a9e10084ddba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_roof2_BC
+    second: {fileID: 2100000, guid: 34e6481004950cc42a4f983ede65d2fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_roof_Tileable
+    second: {fileID: 2100000, guid: d4e5d19f0e8a17f43b13a77226747393, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_walkablePathWay_BC
+    second: {fileID: 2100000, guid: d86e7952048cfc94e8776aa0da1fc359, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_walls_MainHouse_Tilabe
+    second: {fileID: 2100000, guid: f72bc77f2e5c0e04aa5f386c97a3f88a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_walls_sideHouse_Tilable
+    second: {fileID: 2100000, guid: a54e1a0bb66a11a40956ba1d455f8e37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_waterMud
+    second: {fileID: 2100000, guid: 2e58ee3d1dae68a42bdf92fc5d7e1165, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_water_BC
+    second: {fileID: 2100000, guid: c98bbce1d8392b444970e3a5329a98e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_waterplants2_BC
+    second: {fileID: 2100000, guid: 06c5106cb71bf794a82385dcaa430be9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_winepress_BC
+    second: {fileID: 2100000, guid: 449cf97ef45b9f9429d33f8e0ea9ed4a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_wood_and_planks_BC
+    second: {fileID: 2100000, guid: d4b8407ab83944c4fb267a7bd3ba4f4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: standardSurface1
+    second: {fileID: 2100000, guid: 9d706b1281ac8624a8614d87df332080, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 1
+    materialSearch: 0
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 68
+    normalImportMode: 1
+    tangentImportMode: 2
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
